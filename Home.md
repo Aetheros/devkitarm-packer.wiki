@@ -1,1 +1,1 @@
-Welcome to the devkitarm-packer wiki!
+This wiki contains a small guide on how to use my Vagrant VM
